@@ -1,11 +1,12 @@
 import { useState, useEffect, useRef } from 'react';
+import { motion, AnimatePresence } from 'framer-motion';
 import { ArrowLeft, ArrowRight, Volume2, VolumeX } from 'lucide-react';
 import { slides } from './slides';
 import { SlideContent } from './components/SlideContent';
 
 function App() {
   const [currentSlideIndex, setCurrentSlideIndex] = useState(0);
-  const [isMuted, setIsMuted] = useState(true);
+  const [isMuted, setIsMuted] = useState(false);
   const synth = window.speechSynthesis;
   const lastSpokenSlide = useRef<number | null>(null);
 
@@ -23,7 +24,13 @@ function App() {
     if (lastSpokenSlide.current === currentSlideIndex) return;
     lastSpokenSlide.current = currentSlideIndex;
 
-    const fullText = slide.bubbles.join('. ');
+    let fullText = slide.bubbles.join('. ');
+    
+    if (slide.visual?.type === 'split' && slide.visual.items) {
+      const splitText = slide.visual.items.map(item => item.replace(/[\*•]/g, '').trim()).join('. ');
+      fullText = fullText ? `${fullText}. ${splitText}` : splitText;
+    }
+
     if (!fullText) return;
 
     // Small delay to let the animation start
@@ -81,6 +88,12 @@ function App() {
     <div className="app-container">
       {/* Removed tap area to allow scrolling and standard interactions */}
 
+      <div className="mute-btn-container">
+        <div className="nav-key" onClick={(e) => { e.stopPropagation(); setIsMuted(!isMuted); }} title="Toggle Narration">
+          {isMuted ? <VolumeX size={24} /> : <Volume2 size={24} />}
+        </div>
+      </div>
+
       <div className="progress-container">
         <div 
           className="progress-fill" 
@@ -92,9 +105,20 @@ function App() {
         <SlideContent slide={slide} />
       </main>
 
-      <div className="merchant-avatar-container">
-        <img src={slide.cornerImage || "/images/My Images/MerchantDefault.png"} alt="Merchant Avatar" />
-      </div>
+      <AnimatePresence mode="wait">
+        {slide.cornerImage && (
+          <motion.div 
+            key={slide.cornerImage}
+            className="merchant-avatar-container"
+            initial={{ opacity: 0, x: 50 }}
+            animate={{ opacity: 1, x: 0 }}
+            exit={{ opacity: 0, x: 50 }}
+            transition={{ duration: 0.5, ease: "easeInOut" }}
+          >
+            <img src={slide.cornerImage} alt="Merchant Avatar" />
+          </motion.div>
+        )}
+      </AnimatePresence>
 
       <div className="keyboard-nav">
         {currentSlideIndex === 0 && (
@@ -103,9 +127,6 @@ function App() {
           </div>
         )}
         <div className="keys-container">
-          <div className="nav-key" onClick={(e) => { e.stopPropagation(); setIsMuted(!isMuted); }} title="Toggle Narration">
-            {isMuted ? <VolumeX size={24} /> : <Volume2 size={24} />}
-          </div>
           <div className="nav-key" onClick={(e) => { 
             e.stopPropagation(); 
             // Reset the spoken tracker so if they navigate back, it speaks again

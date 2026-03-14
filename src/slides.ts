@@ -22,12 +22,12 @@ export interface SlideData {
 export const slides: SlideData[] = [
   {
     id: 's01',
-    title: 'Smart Guardrails',
-    subtitle: 'The Formula for Quality Reviews',
+    title: 'The Formula for Quality Reviews',
+    secondarySubtitle: '-Yam Cohen',
     avatarState: 'neutral',
-    bubbles: [
-      "- Yam Cohen"
-    ]
+    cornerImage: '/images/My Images/MerchantDefault.png',
+    bubbles: []
+
   },
   {
     id: 's02',
@@ -35,8 +35,9 @@ export const slides: SlideData[] = [
     avatarState: 'neutral',
     cornerImage: '/images/My Images/MechantAndThePot.png',
     bubbles: [
-      "It was another day in the bustling Kingdom of Shopify.",
-      "Searching for growth, I came across a magical black pot."
+      "Just another Tuesday in the Kingdom of Shopify.",
+      "I was hunting for that one trick to spark some real growth,",
+      "and that's when I stumbled upon a mysterious black pot."
     ],
     visual: {
       type: 'list',
@@ -50,9 +51,9 @@ export const slides: SlideData[] = [
     avatarState: 'neutral',
     cornerImage: '/images/My Images/PotAndSign.png',
     bubbles: [
-      "Next to the pot was a sign: 'Give away some goods, and video reviews shall be granted.'",
-      "But there was a catch. I didn't know who would receive my product or what review I'd get in return.",
-      "It was a complete 'Black Box'."
+      "There was a little wooden sign next to it: 'Give away some goods, and video reviews shall be granted.'",
+      "Sounded amazing, right? But here was the catch: I had absolutely no clue who was on the other side.",
+      "Who gets my product? What kind of review do they leave? It was a total black box."
     ],
     visual: {
       type: 'list',
@@ -69,8 +70,8 @@ export const slides: SlideData[] = [
     avatarState: 'neutral',
     cornerImage: '/images/My Images/MerchantThrowApples.png',
     bubbles: [
-      "Hoping for the best, I didn't think twice.",
-      "I threw my best apples into the magic pot."
+      "Well, I’m an optimist. I didn't even blink.",
+      "I grabbed my best apples and tossed them right into the pot."
     ],
     visual: {
       type: 'list',
@@ -83,15 +84,15 @@ export const slides: SlideData[] = [
     avatarState: 'neutral',
     cornerImage: '/images/My Images/ReviewersAndPot.png',
     bubbles: [
-      "Outside the kingdom walls, there is an identical pot.",
-      "Many reviewers are crowded around it, elbowing each other",
-      "Wanting to catch the free products first."
+      "Meanwhile, miles away outside the city walls, there’s an identical pot.",
+      "And there is a massive, chaotic mob of reviewers,",
+      "trying to catch whatever flies out of it first."
     ],
     visual: {
       type: 'list',
       items: [
         "The problem",
-        "❌ Targeting Blindness: Speed beats relevance - The first to apply is not necessarily the suitable reviewer."
+        "❌ Targeting Blindness: It’s a literal free-for-all. The fastest clicker wins the product, not necessarily the person who actually cares about your brand."
       ]
     }
   },
@@ -101,8 +102,8 @@ export const slides: SlideData[] = [
     avatarState: 'neutral',
     cornerImage: '/images/My Images/ShockingResults.png',
     bubbles: [
-      "Days passed. The reviews finally came back.",
-      "I opened the scrolls, and was entirely shocked by what I saw."
+      "A few days go by. The magic works, and the reviews finally pop out of the pot.",
+      "I unravel the scrolls, expecting pure gold... But I was shocked!"
     ],
     visual: {
       type: 'list',
@@ -113,70 +114,68 @@ export const slides: SlideData[] = [
   {
     id: 's07',
     title: 'Instructional Distraction',
-    secondarySubtitle: 'Issue 1',
     avatarState: 'neutral',
     cornerImage: '/images/My Images/GirlAndPot.png',
     bubbles: [
-      "One reviewer just spent the whole video talking about the magic pot.",
-      "They talked about the platform, instead of my apples!"
+      "In the first video, the reviewer spent three entire minutes marveling at the magic pot itself!",
+      "They were like, 'Look at this amazing pot that gave me a free apple!'... completely ignoring the actual product."
     ],
     visual: {
       type: 'list',
       items: [
         "Distraction:",
-        "❌ Reviewers are focused on the platform (the pot) rather than the product (the apple)."
+        "❌ Instructional Distraction: Reviewers are hyping up the platform (the pot) rather than focusing on the product (the apple)."
       ]
     }
   },
   {
     id: 's08',
     title: 'Off-Niche',
-    secondarySubtitle: 'Issue 2',
     avatarState: 'neutral',
-    cornerImage: '/images/My Images/ReviewerShrugs.png',
+    cornerImage: '/images/My Images/DontLikeApple.png',
     bubbles: [
-      "Another reviewer didn't even like apples.",
-      "They didn't try them, they just held them up to the crystal ball and shrugged."
+      "The second video... the guy didn’t even like apples. Honestly.",
+      "He held it up to the camera, kinda shrugged, and put it down. Didn't even take a bite."
     ],
     visual: {
       type: 'list',
       items: [
         "Poor Targeting:",
-        "❌ Reviewer dislikes the niche. Refuses to test the product."
+        "❌ Off-Niche: They just wanted free stuff. They have zero interest in the category, so the review is hollow and useless."
       ]
     }
   },
   {
     id: 's09',
     title: 'Brand Damage',
-    secondarySubtitle: 'Issue 3',
     avatarState: 'neutral',
-    cornerImage: '/images/My Images/ClownReviewer.png',
+    cornerImage: '/images/My Images/Clown.png',
     bubbles: [
-      "The next reviewer was wearing clown makeup... producing entirely bizarre content for my apples."
+      "Then I nervously open the third video...",
+      "The reviewer is literally wearing full, terrifying clown makeup.",
     ],
     visual: {
       type: 'list',
       items: [
         "Brand Damage:",
-        "❌ Reviews shot in clown makeup for no logical reason."
+        "❌ Brand Damage: Totally unhinged, bizarre content that actively hurts the brand's aesthetic and vibe."
       ]
     }
   },
   {
     id: 's09b',
-    title: 'Issue 4 - The Ultimate Betrayal',
+    title: 'The Ultimate Betrayal',
     avatarState: 'neutral',
+    cornerImage: '/images/My Images/Mad.png',
     bubbles: [
-      "And the true kicker? Although I gave away 6 apples, I only got 3 reviews back.",
-      "A mysterious 50% drop-off in fulfillment."
+      "But the real kicker? I threw six of my best apples into that pot.",
+      "I only got three videos back. Half of them just took the goods and ran."
     ],
     visual: {
       type: 'list',
       items: [
         "Sunk Cost & Ghosting:",
-        "❌ Paid in full: 6 apples given.",
-        "❌ Ghosting: Only 3 reviews evaluated."
+        "❌ Ghosting & Sunk Costs: You pay up front, but the platform just leaks inventory into the void. A 50% fulfillment rate is agonizing."
       ]
     }
   },
@@ -184,59 +183,17 @@ export const slides: SlideData[] = [
     id: 's10',
     title: 'The Strategic Crossroads',
     avatarState: 'neutral',
+    cornerImage: '/images/My Images/Crossroads.png',
     bubbles: [
-      "Frustrated and sad, I faced a 3-way crossroad to fix the magic.",
-      "How do I restore honor and quality to the Reviewers.com marketplace?"
-    ]
-  },
-  {
-    id: 's11',
-    title: 'Path A - The AI Gatekeeper',
-    avatarState: 'neutral',
-    bubbles: [
-      "Path A involves upgrading our automated verification to act as a strict Gatekeeper.",
-      "We build Golems to catch errors before they even reach the merchant."
+      "Frustrated, heartbroken, and out of apples, I realized the magic was broken.",
+      "I stood at a three-way crossroads. How do we actually fix this marketplace?"
     ],
     visual: {
       type: 'list',
       items: [
-        "Path A: The Automated Gatekeeper",
-        "• Upgrade AI checks on video size, lighting, and audio.",
-        "• Catch obvious errors automatically."
-      ]
-    }
-  },
-  {
-    id: 's12',
-    title: 'Path B - The Reliability Engine',
-    avatarState: 'neutral',
-    bubbles: [
-      "Path B involves fixing the 'ghosting' issue through punishment and enforcement.",
-      "We build an engine to ensure I get the exact quantity I paid for."
-    ],
-    visual: {
-      type: 'list',
-      items: [
-        "Path B: The Reliability Engine",
-        "• Focus purely on volume fulfillment.",
-        "• Guarantee I get 6 reviews for 6 apples."
-      ]
-    }
-  },
-  {
-    id: 's13',
-    title: 'Path C - Merchant Agency',
-    avatarState: 'neutral',
-    bubbles: [
-      "Path C involves the hardest, but most vital shift:",
-      "Shifting power back to merchants like me, letting us vet the 'who' and define the 'what'."
-    ],
-    visual: {
-      type: 'list',
-      items: [
-        "Path C: Merchant Control",
-        "• Give merchants the keys to curation.",
-        "• Let us set the rules of the quest before shipping."
+        "• A. The Automated Gatekeeper",
+        "• B. The Reliability Engine",
+        "• C. Merchant Agency"
       ]
     }
   },
@@ -244,18 +201,18 @@ export const slides: SlideData[] = [
     id: 's14',
     title: 'Choosing the Path',
     avatarState: 'neutral',
+    cornerImage: '/images/My Images/PathC.png',
     bubbles: [
-      "I knew I had to choose Path C: Merchant Agency.",
-      "AI alone isn't a Seer; it can't automate 'vibes' or brand fit.",
-      "And sending 10 apples just to get 10 bad reviews is a worse defeat than getting 5 great ones. We must encode subjectivity."
+      "Deep down, I knew it had to be Path C: Merchant Agency.",
+      "You can build the smartest AI in the world, but it still can't understand a brand's 'vibe' or truly feel out a creator's energy."
     ],
     visual: {
       type: 'list',
       items: [
         "Why Path C?",
-        "• AI cannot automate subjectivity and 'vibes'.",
-        "• Volume < Quality: 10 bad reviews hurts more than 5 great ones.",
-        "• We must 'Encode Subjectivity'."
+        "• Subjectivity cannot be automated.",
+        "• Solving the 'Post-Production Brief' Paradox.",
+        "• Self-Correcting Ecosystem via Feedback Loops."
       ]
     }
   },
@@ -264,14 +221,17 @@ export const slides: SlideData[] = [
     title: 'Competitive Wisdom',
     subtitle: 'Consulting the Other Kingdoms',
     avatarState: 'neutral',
+    cornerImage: '/images/My Images/Castle.png',
     bubbles: [
-      "Before writing new laws, I consulted the other kingdoms to see their magic."
+      "But before rushing off to sketch wireframes and rewrite the magical laws, I took a breath.",
+      "I looked across the borders to see how the other kingdoms were handling this.",
+      "No point in reinventing the wheel if someone else already forged a good one."
     ],
     visual: {
       type: 'list',
       items: [
-        "Lessons from the Neighbors:",
-        "• Realm of Billo: Uses an 'Application & Approval' flow to ensure selection agency.",
+        "Lessons from the Neighbors",
+        "• Billo: Uses an 'Application & Approval' flow to ensure selection agency.",
         "• Bazaarvoice: Leverages Pre-Qualification Surveys to ensure only eligible reviewers claim products.",
         "• Influee.io: Focuses on a Creators Database to browse history and 'vibe' before shipping."
       ]
@@ -341,9 +301,10 @@ export const slides: SlideData[] = [
     id: 's15',
     title: 'The Formula',
     avatarState: 'neutral',
+    cornerImage: '/images/My Images/Formula.png',
     bubbles: [
-      "After deeply understanding the problem and drawing inspiration from other products' solutions,",
-      "I can now design my approach."
+      "Alright. After shedding some tears over the lost apples, and taking notes from the neighbors, it was time to brew a better potion.",
+      "Time to design the real solution."
     ],
     visual: {
       type: 'list',
@@ -358,8 +319,8 @@ export const slides: SlideData[] = [
     subtitle: 'Part 1',
     avatarState: 'neutral',
     bubbles: [
-      "This solution transforms the platform into a merit-based ecosystem by creating a continuous loop of accountability. ",
-      "Since this is a large-scale solution, I'll prioritize and break it into phases:"
+      "First up: The Reviewer Trust Loop. We need to stop the free-for-all.",
+      "If a creator does a great job, they get rewarded. If they ghost us, there are consequences. We're building this in three straightforward steps."
     ],
     visual: {
       type: 'list',
@@ -380,9 +341,9 @@ export const slides: SlideData[] = [
       type: 'split',
       image: '/screenshots/rate-reviewer.png',
       items: [
-        "Review the Reviewer Form: Launch the post-submission rating interface. This is the primary data source needed to fix the trust gap.",
-        "Shadow Reliability Index: Implement the backend algorithm to track fulfillment, ghosting, and merchant satisfaction.",
-        "Automated Feedback Loop: Provide reviewers with their ratings to set a clear quality standard and \"self-correct\" the community."
+        "Review the Reviewer Form: We launch a post-submission rating interface. If a reviewer does a bad job, the merchant can flag it.",
+        "Shadow Reliability Index: We secretly track everyone's score under the hood. Ghosted on a product? Score drops. Made a great video? Score goes up.",
+        "Automated Feedback Loop: We actually show the reviewers their score. Humans hate a low score. It naturally forces the community to self-correct."
       ]
     }
   },
@@ -395,8 +356,8 @@ export const slides: SlideData[] = [
     visual: {
       type: 'list',
       items: [
-        "Automated Priority Distribution: The Smart-Claim logic. Instead of a free-for-all, the system offers products to top-rated reviewers first. This ensures the best talent gets the inventory without the merchant lifting a finger.",
-        "Tiered Throttling: Automatically restrict low-scoring reviewers to low-value items or probation periods until their reliability improves."
+        "Automated Priority Distribution: We build Smart-Claim logic. Now, when I throw apples in the pot, only the 5-star reviewers get first dibs. The merchant does zero extra work, but gets top-tier videos.",
+        "Tiered Throttling: Those 1-star reviewers? They get put on probation. We restrict them to low-value items until they prove they can be trusted again."
       ]
     }
   },
@@ -410,8 +371,8 @@ export const slides: SlideData[] = [
       type: 'split',
       image: '/screenshots/reviewer-profile.png',
       items: [
-        "Public Reviewer Portfolios: Turn the backend data into a visual \"resume\" (past videos + reliability badges) that reviewers can take pride in.",
-        "Reviewers Selection: The final evolution. Provide a manual \"Apply & Approve\" flow for merchants who want total control over their brand \"vibe,\" while keeping the automated option as the default for everyone else."
+        "Public Portfolios: We take that secret score and make it public. Humans love status. Give them badges and visual 'resumes' to flex their quality.",
+        "Merchant Selection: The final evolution. If I really want to protect my brand vibe, I can manually approve who gets my apples, just like the neighbors at Billo do."
       ]
     }
   },
@@ -421,15 +382,17 @@ export const slides: SlideData[] = [
     subtitle: 'Part 2',
     avatarState: 'neutral',
     bubbles: [
+      "Solution two: The Pre-Claim Contract. We need to stop bad matches before they even happen.",
+      "We turn the merchant's desires into a binding agreement."
     ],
     visual: {
       type: 'split',
       image: '/screenshots/pre-claim-contract.png',
       items: [
-        "• Customizable questions that prevent unqualified reviewers from claiming products they can't realistically test.",
-        "• Brand Notes Relocation:  Reviewers see brand notes at the start of the journey, ensuring they understand expectations before filming (not just at upload).",
-        "• Brief-to-AI: A dynamic feedback loop where the Merchant's specific notes are fed into the LLM to verify content accuracy during submission.",
-        "• \"Smart-Auto-Approve\" Toggle: By default, auto-approves top-tier reviewers based on their Reliability Index, but merchants can toggle this off for absolute manual control."
+        "• The Gatekeeper: We ask a few specific Yes/No questions. Don't own a dog? You can't claim dog food. Simple.",
+        "• Upfront Expectations: Reviewers see exactly what the merchant wants before they ever hit the 'claim' button.",
+        "• Brief-to-AI: We take those exact merchant notes and feed them straight into the AI reviewer. It literally checks if the creator followed instructions.",
+        "• Smart Toggling: We keep things fast by auto-approving high-score creators, but let the merchant flip the manual switch anytime."
       ]
     }
   },
@@ -454,6 +417,7 @@ export const slides: SlideData[] = [
     id: 's18a',
     title: 'Risks',
     avatarState: 'neutral',
+    cornerImage: '/images/My Images/Risk.png',
     bubbles: [
       "\"You can't win without taking some risks in life.\""
     ]
@@ -467,12 +431,12 @@ export const slides: SlideData[] = [
       type: 'list',
       items: [
         "The \"Rich Get Richer\" Cycle",
-        "The risk: By prioritizing top-rated reviewers, new reviewers may find it impossible to enter. This shrinks the pool and slows fulfillment.",
-        "The mitigation: Implement a \"Newcomer Quota\" to ensure a percentage of claims are reserved for unrated users.",
+        "❌ The risk: If top reviewers take everything, newbies never get a shot. The marketplace dries up.",
+        "• The fix: We carve out a strict 'Newcomer Quota' so fresh talent always has a chance to build their score.",
         "",
         "Quality vs. Speed-to-Market",
-        "The risk: Shifting to \"Merchant Selection\" adds manual work. Merchants may face \"decision fatigue\" and campaigns stall.",
-        "The mitigation: A hybrid \"Opt-In\" model with a \"Smart-Auto-Approve\" toggle. System defaults to auto-approve based on Reliability Index."
+        "❌ The risk: Giving merchants manual control slows everything down. They suffer from decision fatigue.",
+        "• The fix: We create a hybrid model. The system auto-approves the best people by default, so it's hands-off, but the merchant can step in if they want to."
       ]
     }
   },
@@ -484,13 +448,13 @@ export const slides: SlideData[] = [
     visual: {
       type: 'list',
       items: [
-        "Claim Friction & Drop-off",
-        "The risk: Adding mandatory \"Yes-No\" questions increases cognitive load. This could lead to fewer claimed products.",
-        "The mitigation: Limit the mandatory questions to a maximum of three.",
+        "Claim Friction",
+        "❌ The risk: If we make reviewers answer too many questions, they'll just close the app and walk away.",
+        "• The fix: Hardcap the survey. Three questions maximum. Keep it fast.",
         "",
         "AI False Rejections",
-        "The risk: Feeding merchant notes into an LLM increases the risk of \"false negatives\" (e.g. failing to recognize product texture). This frustrates good reviewers.",
-        "The mitigation: AI Confidence Thresholding. Only auto-reject if confidence is above 95%, and provide specific feedback on how to improve."
+        "❌ The risk: The AI gets confused and rejects a perfectly good video, completely enraging our best creators.",
+        "• The fix: We only let the AI auto-reject if it is 95% confident. Otherwise, it gracefully flags it for human review."
       ]
     }
   },
@@ -498,17 +462,18 @@ export const slides: SlideData[] = [
     id: 's19',
     title: 'Measuring the Magic (KPIs)',
     avatarState: 'neutral',
+    cornerImage: '/images/My Images/KPI.png',
     bubbles: [
-      "How do we know the formula is working? We track the numbers.",
-      "Our North Star is whether I return to the pot for a second quest."
+      "Talk is cheap. How do we actually know if any of this magic works?",
+      "We track the numbers. We measure trust."
     ],
     visual: {
       type: 'list',
       items: [
         "Key Performance Indicators:",
-        "• The Repeat Quest: Merchant Retention Rate (North Star).",
-        "• The Quality Bar: Average Merchant-to-Reviewer Rating.",
-        "• Closing the Gap: Moving fulfillment from 50% to 85-90%."
+        "• The North Star Metric: Do merchants come back? What percentage launch a second campaign within 60 days?",
+        "• Average Merchant-to-Reviewer Rating: Are the videos actually getting better? We track the new feedback loop scores.",
+        "• Reviewer Retention: Are our 5-star creators sticking around? If this drops, our AI is probably frustrating them with false rejections."
       ]
     }
   },
@@ -516,17 +481,18 @@ export const slides: SlideData[] = [
     id: 's20',
     title: 'Summary: Restoring the Kingdom',
     avatarState: 'neutral',
+    cornerImage: '/images/My Images/Summary.png',
     bubbles: [
-      "I am moving from a strategy of hope to a system of incentives.",
-      "I guard my brand. I am back in control, and my corner of the Kingdom of Shopify is thriving once again."
+      "To sum it up: We are moving from a strategy of blindly hoping for the best, into a systematic engine of incentives.",
+      "I get to guard my brand. I'm back in control. And my corner of the kingdom is thriving once again."
     ],
     visual: {
       type: 'list',
       items: [
-        "Reviewers.com: The Magic Ingredient",
-        "• Moving from hope to incentives.",
-        "• Guarding the brand.",
-        "• Empowering the Merchant."
+        "The Moral of the Story:",
+        "• Hope is not a strategy. Build incentives.",
+        "• A brand's 'vibe' is worth protecting.",
+        "• Give the merchant the keys to the kingdom."
       ]
     }
   }
