@@ -494,16 +494,20 @@ export const slides: SlideData[] = [
   },
   {
     id: 's21',
-    title: 'Thank You!',
+    title: 'Thank You',
     subtitle: 'Any questions?',
     avatarState: 'neutral',
+    cornerImage: '/images/My Images/Thanks.png',
     bubbles: [
       "Thank you so much for your time and for coming on this journey with me.",
       "I'd be happy to answer any questions you might have!"
     ],
     visual: {
       type: 'list',
-      items: []
+      items: [
+        "• yamcohen@gmail.com",
+        "• 054-460-5513"
+      ]
     }
   }
 ];
