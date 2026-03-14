@@ -1,0 +1,526 @@
+:root {
+  --bg-parchment: url('/parchment_bg.png');
+  --text-primary: #3e342f;
+  /* Dark ink brown/grey */
+  --text-muted: #5e5045;
+  --accent-crimson: #7b2c2c;
+  --accent-teal: #3b5c6b;
+  --accent-olive: #4f5e41;
+  --progress-track: rgba(62, 52, 47, 0.1);
+  --progress-fill: var(--accent-olive);
+
+  --font-serif-body: 'EB Garamond', serif;
+  --font-display: 'Cinzel Decorative', serif;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-serif-body);
+  background-color: #fdfaf3;
+  /* Antique cream base fallback */
+  background-image: var(--bg-parchment);
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  color: var(--text-primary);
+  min-height: 100vh;
+  overflow: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.app-container {
+  display: flex;
+  height: 100vh;
+  width: 100vw;
+  position: relative;
+  /* Add an intricate border overlay for the whole app */
+  border: 12px solid transparent;
+  border-image: repeating-linear-gradient(45deg, #3e342f, #3e342f 2px, transparent 2px, transparent 6px) 12 stretch;
+  box-shadow: inset 0 0 50px rgba(0, 0, 0, 0.2);
+}
+
+/* Horizontal Progress Bar */
+.progress-container {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 6px;
+  background: var(--progress-track);
+  z-index: 1000;
+  overflow: hidden;
+  display: flex;
+  align-items: flex-start;
+  border-bottom: 1px solid rgba(62, 52, 47, 0.3);
+}
+
+.progress-fill {
+  height: 100%;
+  background: var(--progress-fill);
+  transition: width 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+/* Layout */
+.presentation-layout {
+  display: flex;
+  flex: 1;
+  width: 100%;
+  height: 100%;
+  align-items: center;
+  justify-content: center;
+  padding-top: 10px;
+}
+
+/* Main Visual Area */
+.main-visual-area {
+  position: relative;
+  width: 100%;
+  max-width: 95vw;
+  /* Allow it to use almost full width */
+  height: 85vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+}
+
+.presentation-slide {
+  width: 100%;
+  height: 100%;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+}
+
+.slide-content-inner {
+  flex: 1;
+  padding: clamp(20px, 5vh, 60px) clamp(30px, 8vw, 100px);
+  color: var(--text-primary);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  overflow-y: auto;
+  /* Changed to auto to allow scrolling when content is too tall */
+  overflow-x: hidden;
+}
+
+/* Ribbon Banner Title */
+.slide-title-wrapper {
+  position: relative;
+  margin-bottom: clamp(25px, 5vh, 50px);
+  align-self: center;
+  text-align: center;
+  z-index: 2;
+}
+
+.slide-title {
+  font-family: var(--font-display);
+  font-size: clamp(2.5rem, 5vw, 4.5rem);
+  font-weight: 700;
+  color: var(--text-primary);
+  text-shadow: 1px 1px 0 rgba(255, 255, 255, 0.5);
+  line-height: 1.1;
+  display: inline-block;
+  padding: 10px 40px;
+  border-top: 2px solid var(--text-primary);
+  border-bottom: 2px solid var(--text-primary);
+  position: relative;
+}
+
+.slide-title::before,
+.slide-title::after {
+  content: '⬥';
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--accent-crimson);
+  font-size: 1.5rem;
+}
+
+.slide-title::before {
+  left: 10px;
+}
+
+.slide-title::after {
+  right: 10px;
+}
+
+.slide-subtitle {
+  font-family: var(--font-serif-body);
+  font-size: clamp(1.4rem, 2.5vw, 2rem);
+  font-weight: 500;
+  color: var(--text-muted);
+  font-style: italic;
+  margin-top: 15px;
+  display: block;
+}
+
+/* Story Text Box (Replacing the Comic Bubble) */
+.story-text-wrapper {
+  background: rgba(253, 250, 243, 0.85);
+  /* parchment wash */
+  border: 1px solid rgba(62, 52, 47, 0.3);
+  box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.05), inset 0 0 20px rgba(62, 52, 47, 0.05);
+  padding: clamp(20px, 4vh, 35px) clamp(30px, 5vw, 50px);
+  border-radius: 4px;
+  margin-bottom: clamp(20px, 4vh, 40px);
+  max-width: 90vw;
+  /* allow more width here too */
+  align-self: center;
+  text-align: center;
+  position: relative;
+}
+
+/* Deckled Edge effect for story box */
+.story-text-wrapper::before {
+  content: '';
+  position: absolute;
+  top: 4px;
+  left: 4px;
+  right: 4px;
+  bottom: 4px;
+  border: 1px dashed rgba(62, 52, 47, 0.4);
+  pointer-events: none;
+}
+
+.story-text {
+  font-family: var(--font-serif-body);
+  font-size: clamp(1.4rem, 2.8vw, 2rem);
+  line-height: 1.5;
+  color: var(--text-primary);
+  font-weight: 500;
+  margin-bottom: 12px;
+}
+
+.story-text:last-child {
+  margin-bottom: 0;
+}
+
+.story-text strong {
+  color: var(--accent-crimson);
+  font-weight: 600;
+}
+
+
+/* Visual Lists (The Map Legend style) */
+.visual-list {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: clamp(12px, 2.5vh, 20px);
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.visual-list .list-item {
+  display: flex;
+  gap: clamp(12px, 2vw, 20px);
+  align-items: flex-start;
+  background: transparent;
+  border-bottom: 1px solid rgba(62, 52, 47, 0.15);
+  padding: clamp(10px, 2vh, 15px) clamp(10px, 2vw, 20px);
+  font-size: clamp(1.2rem, 2.2vw, 1.5rem);
+  line-height: 1.4;
+  color: var(--text-primary);
+  transition: transform 0.2s ease, background 0.2s ease;
+}
+
+.visual-list .list-item:hover {
+  transform: translateX(4px);
+  background: rgba(62, 52, 47, 0.03);
+}
+
+.visual-list .list-header {
+  border-bottom: 2px solid var(--accent-teal);
+  padding-bottom: 10px;
+  margin-bottom: 5px;
+}
+
+.visual-list .header-text {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: clamp(1.6rem, 2.8vw, 2.2rem);
+  color: var(--accent-teal);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.visual-list strong {
+  color: var(--accent-crimson);
+  font-weight: 600;
+  display: block;
+  margin-bottom: clamp(4px, 0.8vh, 8px);
+  font-size: clamp(1.3rem, 2.4vw, 1.6rem);
+}
+
+.mockup-content {
+  font-size: clamp(1.2rem, 2.2vw, 1.6rem);
+  font-family: var(--font-serif-body);
+  background: rgba(253, 250, 243, 0.5);
+  padding: clamp(20px, 4vh, 40px);
+  border: 1px solid rgba(62, 52, 47, 0.2);
+  color: var(--text-primary);
+  line-height: 1.6;
+  text-align: center;
+  max-width: 800px;
+  margin: 0 auto;
+  font-style: italic;
+}
+
+/* Split Layout (Text left, Image right) */
+.split-content {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  /* Center the elements when they are small */
+  gap: clamp(30px, 6vw, 80px);
+  /* slightly larger gap since they are centered now */
+  width: 100%;
+  margin: 0 auto;
+  height: 100%;
+}
+
+.split-text {
+  flex: 1;
+  /* Keep text at 1 fraction */
+  display: flex;
+  flex-direction: column;
+  gap: clamp(15px, 2vh, 25px);
+  font-size: clamp(1.2rem, 2vw, 1.6rem);
+  line-height: 1.5;
+}
+
+.split-text-item {
+  display: flex;
+  align-items: flex-start;
+  background: rgba(253, 250, 243, 0.8);
+  padding: clamp(15px, 2vh, 20px);
+  border-radius: 6px;
+  border-left: 4px solid var(--accent-teal);
+  box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+.split-image {
+  flex: 1;
+  /* Give the image significantly more space */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 10px;
+}
+
+.split-image img {
+  max-width: 100%;
+  max-height: 70vh;
+  border-radius: 8px;
+  border: 2px solid rgba(62, 52, 47, 0.2);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+  object-fit: contain;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.split-image img:hover,
+.mockup-content img:hover {
+  transform: scale(1.02);
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+}
+
+/* Fullscreen Image Overlay */
+.fullscreen-image-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: rgba(20, 15, 13, 0.9);
+  z-index: 9999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px;
+  backdrop-filter: blur(5px);
+  cursor: zoom-out;
+}
+
+.fullscreen-image {
+  max-width: 95%;
+  max-height: 95vh;
+  object-fit: contain;
+  border-radius: 8px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+  cursor: default;
+}
+
+.close-fullscreen-btn {
+  position: absolute;
+  top: 25px;
+  right: 25px;
+  background: rgba(255, 255, 255, 0.1);
+  border: none;
+  color: #fff;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.close-fullscreen-btn:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+
+/* No-mockup fallback */
+.text-only-slide {
+  max-width: 1000px;
+  margin: 0 auto;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+}
+
+.text-only-title {
+  font-family: var(--font-display);
+  font-size: clamp(3.5rem, 6vw, 5.5rem);
+  font-weight: 700;
+  line-height: 1.1;
+  margin-bottom: 2rem;
+  color: var(--accent-crimson);
+}
+
+.text-only-subtitle {
+  font-size: clamp(1.5rem, 3vw, 2.2rem);
+  color: var(--text-muted);
+  font-style: italic;
+}
+
+
+/* Keyboard Nav Hint */
+.keyboard-nav {
+  position: absolute;
+  bottom: 40px;
+  left: 40px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+  z-index: 100;
+}
+
+.keys-container {
+  display: flex;
+  gap: 8px;
+}
+
+.nav-key {
+  width: 50px;
+  height: 50px;
+  background: #fdfaf3;
+  border: 1px solid #3e342f;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #3e342f;
+  font-weight: bold;
+  box-shadow: 2px 2px 0 rgba(62, 52, 47, 0.2);
+  cursor: pointer;
+  transition: all 0.1s;
+}
+
+.nav-key:active,
+.nav-key.active {
+  transform: translateY(2px) translateX(2px);
+  box-shadow: 0 0 0 rgba(62, 52, 47, 0.2);
+}
+
+.nav-key.accent {
+  background: var(--accent-olive);
+  color: #fff;
+  border-color: #2e3a24;
+}
+
+.nav-tooltip {
+  background: rgba(253, 250, 243, 0.95);
+  border: 1px solid #3e342f;
+  color: #3e342f;
+  padding: 10px 20px;
+  font-weight: 500;
+  font-style: italic;
+  font-size: 1.1rem;
+  box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.1);
+  font-family: var(--font-serif-body);
+}
+
+/* Mobile tap area */
+.tap-area {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 90;
+}
+
+.toggle-bubbles-btn {
+  position: absolute;
+  bottom: 40px;
+  right: 40px;
+  z-index: 100;
+}
+
+.merchant-avatar-container {
+  position: absolute;
+  bottom: 20px;
+  right: 20px;
+  height: clamp(800px, 15vh, 1600px);
+  z-index: 95;
+  pointer-events: none;
+  /* So it doesn't block clicks */
+}
+
+.merchant-avatar-container img {
+  height: 100%;
+  width: auto;
+  object-fit: contain;
+  filter: drop-shadow(2px 4px 12px rgba(62, 52, 47, 0.3));
+}
+
+/* Responsiveness for laptops and smaller screens */
+@media (max-width: 1100px),
+(max-height: 800px) {
+  .split-content {
+    flex-direction: column;
+    justify-content: flex-start;
+    gap: 30px;
+  }
+
+  .split-image img {
+    max-height: 40vh;
+    /* Don't let image dominate vertical space when stacked */
+  }
+
+  /* Allow main visual area more vertical height so scrolling isn't immediately required */
+  .main-visual-area {
+    height: 90vh;
+  }
+
+  .slide-content-inner {
+    justify-content: flex-start;
+    /* Start from top so user can scroll down */
+    padding-top: 40px;
+  }
+}
