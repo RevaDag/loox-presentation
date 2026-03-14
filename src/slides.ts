@@ -320,7 +320,8 @@ export const slides: SlideData[] = [
     avatarState: 'neutral',
     bubbles: [
       "First up: The Reviewer Trust Loop. We need to stop the free-for-all.",
-      "If a creator does a great job, they get rewarded. If they ghost us, there are consequences. We're building this in three straightforward steps."
+      "If a creator does a great job, they get rewarded. If they ghost us, there are consequences.",
+      "We will build this in three straightforward steps."
     ],
     visual: {
       type: 'list',
@@ -343,7 +344,7 @@ export const slides: SlideData[] = [
       items: [
         "Review the Reviewer Form: We launch a post-submission rating interface. If a reviewer does a bad job, the merchant can flag it.",
         "Shadow Reliability Index: We secretly track everyone's score under the hood. Ghosted on a product? Score drops. Made a great video? Score goes up.",
-        "Automated Feedback Loop: We actually show the reviewers their score. Humans hate a low score. It naturally forces the community to self-correct."
+        "Automated Feedback Loop: We show the reviewers their review's score. It naturally forces the community to self-correct."
       ]
     }
   },
@@ -356,8 +357,8 @@ export const slides: SlideData[] = [
     visual: {
       type: 'list',
       items: [
-        "Automated Priority Distribution: We build Smart-Claim logic. Now, when I throw apples in the pot, only the 5-star reviewers get first dibs. The merchant does zero extra work, but gets top-tier videos.",
-        "Tiered Throttling: Those 1-star reviewers? They get put on probation. We restrict them to low-value items until they prove they can be trusted again."
+        "• Automated Priority Distribution: We build Smart-Claim logic. Now, when I throw apples in the pot, the 5-star reviewers will get first dibs. The merchant does zero extra work, but gets top-tier videos.",
+        "• Tiered Throttling: Those 1-star reviewers? They get put on probation. We restrict them to low-value items until they prove they can be trusted again."
       ]
     }
   },
@@ -371,8 +372,8 @@ export const slides: SlideData[] = [
       type: 'split',
       image: '/screenshots/reviewer-profile.png',
       items: [
-        "Public Portfolios: We take that secret score and make it public. Humans love status. Give them badges and visual 'resumes' to flex their quality.",
-        "Merchant Selection: The final evolution. If I really want to protect my brand vibe, I can manually approve who gets my apples, just like the neighbors at Billo do."
+        "Public Portfolios: We take that secret score and make it public. Give reviewers badges and visual 'resumes' to flex their quality.",
+        "Merchant Selection: The final evolution. If I really want to protect my brand vibe, I can manually approve who gets my apples, this toggle is off by default."
       ]
     }
   },
@@ -381,18 +382,15 @@ export const slides: SlideData[] = [
     title: 'The "Pre-Claim" Contract',
     subtitle: 'Part 2',
     avatarState: 'neutral',
-    bubbles: [
-      "Solution two: The Pre-Claim Contract. We need to stop bad matches before they even happen.",
-      "We turn the merchant's desires into a binding agreement."
-    ],
+    bubbles: [],
     visual: {
       type: 'split',
       image: '/screenshots/pre-claim-contract.png',
       items: [
-        "• The Gatekeeper: We ask a few specific Yes/No questions. Don't own a dog? You can't claim dog food. Simple.",
+        "• The Gatekeeper: We ask a few specific Yes-No questions. Don't own a dog? You can't claim dog food. Simple.",
         "• Upfront Expectations: Reviewers see exactly what the merchant wants before they ever hit the 'claim' button.",
         "• Brief-to-AI: We take those exact merchant notes and feed them straight into the AI reviewer. It literally checks if the creator followed instructions.",
-        "• Smart Toggling: We keep things fast by auto-approving high-score creators, but let the merchant flip the manual switch anytime."
+        "• Smart Toggling: We keep things fast by auto-approving high-score creators, but let the merchant flip the manual switch if they want more control."
       ]
     }
   },
@@ -409,7 +407,7 @@ export const slides: SlideData[] = [
       items: [
         "Strategic Boundaries:",
         "❌ No Forced Transition to Phase 3 (Manual Selection): I will not automatically proceed to building manual Reviewer Portfolios or the Selection Dashboard if Phase 1 and 2 successfully move our KPIs.",
-        "❌ The Invisible Solution Logic: If the backend Reliability Index and automated \"Smart-Claim\" logic restore merchant trust and raise the fulfillment rate to 90%, adding a manual selection step becomes unnecessary overhead. Our goal is to solve the problem with the least amount of merchant effort possible"
+        "❌ The Invisible Solution Logic: If the backend Reliability Index and automated \"Smart-Claim\" logic restore merchant trust and raise the fulfillment rate to 90%, adding a manual selection step becomes unnecessary overhead. Our goal is to solve the problem with the least amount of merchant effort possible."
       ]
     }
   },
@@ -461,16 +459,14 @@ export const slides: SlideData[] = [
   {
     id: 's19',
     title: 'Measuring the Magic (KPIs)',
+    subtitle: 'How do we actually know if any of this magic works?',
     avatarState: 'neutral',
     cornerImage: '/images/My Images/KPI.png',
-    bubbles: [
-      "Talk is cheap. How do we actually know if any of this magic works?",
-      "We track the numbers. We measure trust."
-    ],
+    bubbles: [],
     visual: {
       type: 'list',
       items: [
-        "Key Performance Indicators:",
+        "Key Performance Indicato/+rs:",
         "• The North Star Metric: Do merchants come back? What percentage launch a second campaign within 60 days?",
         "• Average Merchant-to-Reviewer Rating: Are the videos actually getting better? We track the new feedback loop scores.",
         "• Reviewer Retention: Are our 5-star creators sticking around? If this drops, our AI is probably frustrating them with false rejections."
@@ -494,6 +490,20 @@ export const slides: SlideData[] = [
         "• A brand's 'vibe' is worth protecting.",
         "• Give the merchant the keys to the kingdom."
       ]
+    }
+  },
+  {
+    id: 's21',
+    title: 'Thank You!',
+    subtitle: 'Any questions?',
+    avatarState: 'neutral',
+    bubbles: [
+      "Thank you so much for your time and for coming on this journey with me.",
+      "I'd be happy to answer any questions you might have!"
+    ],
+    visual: {
+      type: 'list',
+      items: []
     }
   }
 ];

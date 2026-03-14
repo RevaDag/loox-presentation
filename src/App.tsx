@@ -26,9 +26,15 @@ function App() {
 
     let fullText = slide.bubbles.join('. ');
     
-    if (slide.visual?.type === 'split' && slide.visual.items) {
-      const splitText = slide.visual.items.map(item => item.replace(/[\*•]/g, '').trim()).join('. ');
-      fullText = fullText ? `${fullText}. ${splitText}` : splitText;
+    if ((slide.visual?.type === 'split' || slide.visual?.type === 'list') && slide.visual.items) {
+      const visualText = slide.visual.items
+        .filter(item => item.trim() !== '') // Filter out empty strings
+        .map(item => item.replace(/[\*•❌]/g, '').trim())
+        .join('. ');
+        
+      if (visualText) {
+        fullText = fullText ? `${fullText}. ${visualText}` : visualText;
+      }
     }
 
     if (!fullText) return;
