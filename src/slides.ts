@@ -452,7 +452,7 @@ export const slides: SlideData[] = [
         "",
         "AI False Rejections",
         "❌ The risk: The AI gets confused and rejects a perfectly good video, completely enraging our best creators.",
-        "• The fix: We only let the AI auto-reject if it is 95% confident. Otherwise, it gracefully flags it for human review."
+        "• The fix: We only let the AI auto-reject if it is 95% confident, and provide feedback on why it rejected it."
       ]
     }
   },
@@ -466,7 +466,7 @@ export const slides: SlideData[] = [
     visual: {
       type: 'list',
       items: [
-        "Key Performance Indicato/+rs:",
+        "Key Performance Indicators:",
         "• The North Star Metric: Do merchants come back? What percentage launch a second campaign within 60 days?",
         "• Average Merchant-to-Reviewer Rating: Are the videos actually getting better? We track the new feedback loop scores.",
         "• Reviewer Retention: Are our 5-star creators sticking around? If this drops, our AI is probably frustrating them with false rejections."
