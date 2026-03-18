@@ -191,28 +191,6 @@ export const slides: SlideData[] = [
     visual: {
       type: 'list',
       items: [
-        "• A. The Automated Gatekeeper",
-        "• B. The Reliability Engine",
-        "• C. Merchant Agency"
-      ]
-    }
-  },
-  {
-    id: 's14',
-    title: 'Choosing the Path',
-    avatarState: 'neutral',
-    cornerImage: '/images/My Images/PathC.png',
-    bubbles: [
-      "Deep down, I knew it had to be Path C: Merchant Agency.",
-      "You can build the smartest AI in the world, but it still can't understand a brand's 'vibe' or truly feel out a creator's energy."
-    ],
-    visual: {
-      type: 'list',
-      items: [
-        "Why Path C?",
-        "• Subjectivity cannot be automated.",
-        "• Solving the 'Post-Production Brief' Paradox.",
-        "• Self-Correcting Ecosystem via Feedback Loops."
       ]
     }
   },
